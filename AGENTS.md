@@ -47,7 +47,7 @@ Prima di aggiungere qualcosa si guarda come sono fatte le pagine che esistono gi
 
 ## 5. La home
 
-Ordine fisso: apertura con il robot → barra dei numeri → **Fotovoltaico** (si apre col simulatore del risparmio, poi tre schede: aziende con conto alla rovescia, casa, controllo impianto) → mappa "Dall'Italia, verso il mondo" → Progetti concreti → Metodo → Esperienza → Contatto → pulsanti delle sezioni → modulo → piè di pagina.
+Ordine fisso: apertura con il robot → barra dei numeri → **Fotovoltaico** (si apre col simulatore del risparmio, poi tre schede: aziende (il conto alla rovescia solo con un bando aperto), casa, controllo impianto) → mappa "Dall'Italia, verso il mondo" → Progetti concreti → Metodo → Esperienza → Contatto → pulsanti delle sezioni → modulo → piè di pagina.
 
 - La home mostra anteprime; i dettagli stanno nelle pagine dedicate.
 - Niente fasce nuove tra l'apertura e la barra dei numeri.
